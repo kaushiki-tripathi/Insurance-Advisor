@@ -18,7 +18,7 @@ function Navbar() {
 ];
 
   return (
-    <nav className="flex items-center justify-between px-10 py-6 border-b border-gray-100 bg-black">
+    <nav className="sticky top-0 z-50 flex items-center justify-between bg-black px-10 py-6">
 
       <h2 className="text-2xl font-bold  text-gray-300 ">Insurance Advisor</h2>
 
