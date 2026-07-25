@@ -25,13 +25,14 @@ function Footer() {
   return (
     <footer className="bg-[#1A1A1A] text-white mt-24">
       <div className="max-w-7xl mx-auto px-6 py-16">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
           {/* Brand */}
 
-          <div>
+          <div className="mr-">
             <h2 className="text-3xl font-bold text-yellow-400">
               Akhilesh Kumar Tripathi
             </h2>
+            <p className="mt-2 text-sm font-normal">ZM Club Member</p>
 
             <p className="mt-2 text-lg font-medium">LIC Insurance Advisor</p>
 
@@ -63,7 +64,7 @@ function Footer() {
 
           {/* Quick Links */}
 
-          <div>
+          <div className="ml-15">
             <h3 className="text-xl font-semibold mb-6">Quick Links</h3>
 
             <ul className="space-y-4">

@@ -21,13 +21,13 @@ function WhyChooseUs() {
     },
     {
       icon: Shield,
-      title: "500+ Policies Issued",
+      title: "1000+ Policies Issued",
       description:
         "A proven track record of assisting clients in securing their future with the right insurance coverage.",
     },
     {
       icon: Users,
-      title: "100+ Happy Families",
+      title: "300+ Happy Families",
       description:
         "Trusted by families across Kanpur and nearby regions for dependable insurance advice and lifelong support.",
     },

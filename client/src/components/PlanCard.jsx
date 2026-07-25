@@ -4,7 +4,7 @@ const PlanCard = ({ plan }) => {
   const Icon = plan.icon;
 
   return (
-    <article className="group relative h-[400px] cursor-pointer overflow-hidden rounded-[32px] border border-gray-200 bg-white shadow-sm transition-all duration-500 hover:bg-black hover:shadow-2xl">
+    <article className="group relative h-[400px] cursor-pointer overflow-hidden rounded-[32px] border border-gray-200 bg-white shadow-sm transition-all duration-500 hover:bg-[#2a2a2a] hover:shadow-2xl">
       {/* ---------------- NORMAL CARD ---------------- */}
       <div
         className="
