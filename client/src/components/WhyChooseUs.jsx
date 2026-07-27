@@ -34,25 +34,25 @@ function WhyChooseUs() {
   ];
 
   return (
-    <section className="bg-[#171717] py-28">
-      <div className="max-w-7xl mx-auto px-6">
+    <section className="bg-[#171717] py-14 sm:py-20 lg:py-28">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6">
 
         {/* Heading */}
 
         <div className="text-center">
-          <h2 className="text-4xl md:text-5xl lg:text-5xl font-bold text-white">
+          <h2 className="text-2xl sm:text-4xl lg:text-5xl font-bold text-white">
             Why Choose Us?
           </h2>
 
-          <p className="text-gray-400 mt-6 max-w-2xl mx-auto text-lg">
+          <p className="text-gray-400 mt-3 sm:mt-6 max-w-2xl mx-auto text-sm sm:text-lg">
             Experience, trust, and personalized guidance to help you
             protect what matters most.
           </p>
         </div>
 
-        {/* Cards */}
+        {/* Cards - 2 in one row on mobile */}
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5 mt-20">
+        <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-6 mt-8 sm:mt-16">
 
           {features.map((feature, index) => {
             const Icon = feature.icon;
@@ -64,15 +64,15 @@ function WhyChooseUs() {
                   bg-[#1F1F1F]
                   border
                   border-yellow-500/20
-                  rounded-3xl
-                  p-5
+                  rounded-xl sm:rounded-3xl
+                  p-3 sm:p-6
                   text-center
                   flex
                   flex-col
                   items-center
                   transition-all
                   duration-300
-                  hover:-translate-y-3
+                  hover:-translate-y-2
                   hover:border-yellow-500
                   hover:shadow-2xl
                   hover:shadow-yellow-500/10
@@ -83,28 +83,33 @@ function WhyChooseUs() {
 
                 <div
                   className="
-                    w-16
-                    h-16
+                    w-9
+                    h-9
+                    sm:w-16
+                    sm:h-16
                     bg-yellow-500
-                    rounded-3xl
+                    rounded-xl
+                    sm:rounded-3xl
                     flex
                     items-center
                     justify-center
-                    mb-8
+                    mb-2.5
+                    sm:mb-8
+                    shrink-0
                   "
                 >
-                  <Icon className="w-11 h-11 text-black" />
+                  <Icon className="w-5 h-5 sm:w-10 sm:h-10 text-black" />
                 </div>
 
                 {/* Title */}
 
-                <h3 className="text-2xl font-bold text-white leading-snug">
+                <h3 className="text-xs sm:text-xl lg:text-2xl font-bold text-white leading-snug">
                   {feature.title}
                 </h3>
 
                 {/* Description */}
 
-                <p className="text-gray-400 mt-5 leading-8">
+                <p className="text-gray-400 mt-1 sm:mt-4 text-[11px] sm:text-base leading-tight sm:leading-relaxed line-clamp-3 sm:line-clamp-none">
                   {feature.description}
                 </p>
               </div>

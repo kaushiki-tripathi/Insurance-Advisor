@@ -23,51 +23,51 @@ function Footer() {
   ];
 
   return (
-    <footer className="bg-[#1A1A1A] text-white mt-24">
-      <div className="max-w-7xl mx-auto px-6 py-16">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+    <footer className="bg-[#1A1A1A] text-white mt-12 sm:mt-24">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 py-10 sm:py-16">
+        <div className="grid grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-10">
           {/* Brand */}
 
-          <div className="mr-">
-            <h2 className="text-3xl font-bold text-yellow-400">
+          <div className="col-span-2 lg:col-span-1">
+            <h2 className="text-xl sm:text-3xl font-bold text-yellow-400">
               Akhilesh Kumar Tripathi
             </h2>
-            <p className="mt-2 text-sm font-normal">ZM Club Member</p>
+            <p className="mt-1 text-xs sm:text-sm font-normal">ZM Club Member</p>
 
-            <p className="mt-2 text-lg font-medium">LIC Insurance Advisor</p>
+            <p className="mt-1 text-xs sm:text-lg font-medium text-gray-200">LIC Insurance Advisor</p>
 
-            <p className="mt-5 text-gray-400 leading-7">
+            <p className="mt-3 sm:mt-5 text-gray-400 text-xs sm:text-base leading-relaxed sm:leading-7">
               Helping families secure their financial future with trusted LIC
               guidance, personalized insurance solutions, and lifelong support.
             </p>
 
-            <div className="flex gap-4 mt-8">
+            <div className="flex gap-3 sm:gap-4 mt-4 sm:mt-8">
               <a
                 href="https://linkedin.com"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="p-3 rounded-full bg-slate-800 hover:bg-yellow-400 hover:text-black transition duration-300"
+                className="p-2.5 sm:p-3 rounded-full bg-slate-800 hover:bg-yellow-400 hover:text-black transition duration-300"
               >
-                <FaLinkedinIn size={18} />
+                <FaLinkedinIn size={16} />
               </a>
 
               <a
                 href="mailto:tripathi.licagent@gmail.com"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="p-3 rounded-full bg-slate-800 hover:bg-yellow-400 hover:text-black transition duration-300"
+                className="p-2.5 sm:p-3 rounded-full bg-slate-800 hover:bg-yellow-400 hover:text-black transition duration-300"
               >
-                <Mail size={18} />
+                <Mail size={16} />
               </a>
             </div>
           </div>
 
           {/* Quick Links */}
 
-          <div className="ml-15">
-            <h3 className="text-xl font-semibold mb-6">Quick Links</h3>
+          <div>
+            <h3 className="text-sm sm:text-xl font-semibold mb-3 sm:mb-6 text-yellow-400 lg:text-white">Quick Links</h3>
 
-            <ul className="space-y-4">
+            <ul className="space-y-2 sm:space-y-4 text-xs sm:text-base">
               {quickLinks.map((link) => (
                 <li key={link.name}>
                   <Link
@@ -84,9 +84,9 @@ function Footer() {
           {/* Insurance Plans */}
 
           <div>
-            <h3 className="text-xl font-semibold mb-6">Insurance Plans</h3>
+            <h3 className="text-sm sm:text-xl font-semibold mb-3 sm:mb-6 text-yellow-400 lg:text-white">Insurance Plans</h3>
 
-            <ul className="space-y-4">
+            <ul className="space-y-2 sm:space-y-4 text-xs sm:text-base">
               {plans.map((plan) => (
                 <li
                   key={plan}
@@ -100,12 +100,12 @@ function Footer() {
 
           {/* Contact */}
 
-          <div>
-            <h3 className="text-xl font-semibold mb-6">Contact</h3>
+          <div className="col-span-2 sm:col-span-1 lg:col-span-1">
+            <h3 className="text-sm sm:text-xl font-semibold mb-3 sm:mb-6 text-yellow-400 lg:text-white">Contact</h3>
 
-            <div className="space-y-5">
-              <div className="flex items-start gap-3">
-                <Phone className="text-yellow-400 mt-1" size={18} />
+            <div className="space-y-3 sm:space-y-5 text-xs sm:text-base">
+              <div className="flex items-start gap-2.5 sm:gap-3">
+                <Phone className="text-yellow-400 mt-0.5 shrink-0" size={16} />
 
                 <a
                   href="tel:+919451546601"
@@ -115,19 +115,19 @@ function Footer() {
                 </a>
               </div>
 
-              <div className="flex items-start gap-3">
-                <Mail className="text-yellow-400 mt-1" size={18} />
+              <div className="flex items-start gap-2.5 sm:gap-3">
+                <Mail className="text-yellow-400 mt-0.5 shrink-0" size={16} />
 
                 <a
                   href="mailto:tripathi.licagent@gmail.com"
-                  className="text-gray-400 hover:text-yellow-400 transition"
+                  className="text-gray-400 hover:text-yellow-400 transition truncate"
                 >
                   tripathi.licagent@gmail.com
                 </a>
               </div>
 
-              <div className="flex items-start gap-3">
-                <MapPin className="text-yellow-400 mt-1" size={18} />
+              <div className="flex items-start gap-2.5 sm:gap-3">
+                <MapPin className="text-yellow-400 mt-0.5 shrink-0" size={16} />
 
                 <a
                   href="https://maps.google.com/?q=Kanpur,Uttar Pradesh"
@@ -142,22 +142,22 @@ function Footer() {
           </div>
         </div>
 
-        <div className="border-t border-gray-600 mt-14 pt-8 flex flex-col md:flex-row justify-between items-center gap-5">
-          <p className="text-gray-500 text-sm">
+        <div className="border-t border-gray-800 mt-8 sm:mt-14 pt-6 sm:pt-8 flex flex-col sm:flex-row justify-between items-center gap-3 sm:gap-5 text-center sm:text-left">
+          <p className="text-gray-500 text-xs sm:text-sm">
             © 2026 Akhilesh Kumar Tripathi. All Rights Reserved.
           </p>
 
-          <div className="flex gap-6">
+          <div className="flex gap-4 sm:gap-6 text-xs sm:text-sm">
             <Link
               to="/privacy"
-              className="text-gray-500 hover:text-yellow-400 text-sm transition"
+              className="text-gray-500 hover:text-yellow-400 transition"
             >
               Privacy Policy
             </Link>
 
             <Link
               to="/terms"
-              className="text-gray-500 hover:text-yellow-400 text-sm transition"
+              className="text-gray-500 hover:text-yellow-400 transition"
             >
               Terms & Conditions
             </Link>
