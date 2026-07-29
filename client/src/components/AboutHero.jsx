@@ -1,110 +1,225 @@
 import advisorImage from "../assets/images/advisor-image.jpeg";
-// import { Check } from "lucide-react";
+import {
+  Award,
+  BadgeCheck,
+  Briefcase,
+  CalendarDays,
+  ShieldCheck,
+  User,
+  PhoneCall,
+  ArrowRight,
+} from "lucide-react";
 
+const highlights = [
+  "Personalized LIC Planning",
+  "Honest & Transparent Advice",
+  "Claim Assistance",
+  "Lifetime Policy Support",
+];
 
 function AboutHero() {
   return (
-    <section className="py-8 md:py-16 lg:py-18 bg-white overflow-hidden">
+    <section className="py-8 md:py-16 lg:py-20 bg-gray-50">
       <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="overflow-hidden rounded-3xl border border-gray-200 bg-white shadow-xl">
+          {/* Header */}
 
-        <div className="flex flex-col-reverse lg:flex-row justify-between items-center lg:items-start gap-8 md:gap-12 lg:gap-16">
+          <div className="bg-gray-900 px-6 py-8 text-center">
+            <h2 className="mt-4 text-3xl md:text-4xl font-bold text-white">
+              Meet Your Trusted LIC Advisor
+            </h2>
 
-          {/* Left Content */}
-
-          <div className="flex-1 text-center lg:text-left">
-
-            <span className="inline-flex items-center rounded-full bg-yellow-100 px-4 py-2 text-sm font-semibold text-yellow-700">
-              About Your Advisor
-            </span>
-
-            <h1 className="mt-6 text-3xl md:text-4xl lg:text-5xl font-bold leading-tight text-gray-900">
-              Trusted Advice Today, 
-              <br />
-              <span className="text-yellow-500"> Financial Security Tomorrow.</span>
-            </h1>
-
-            <p className="mt-4 lg:mt-6 text-sm md:text-base lg:text-lg leading-relaxed lg:leading-8 max-w-2xl mx-auto lg:mx-0">
-              My objective is to help you choose the right LIC plans with complete transparency, and continued support throughout
-              your insurance journey.
+            <p className="mt-3 text-gray-300 max-w-2xl mx-auto leading-7">
+              Dedicated to protecting families with trusted LIC plans, honest
+              guidance, and long-term financial security.
             </p>
-
-            <div className="mt-6 lg:mt-8">
-
-              <div className="flex items-center justify-center lg:justify-start gap-2">
-                <span className="text-yellow-500 text-xl">✔</span>
-                <span className="text-gray-700 font-medium">
-                  Personalized LIC Policy Guidance
-                </span>
-              </div>
-
-              <div className="flex items-center justify-center lg:justify-start gap-2">
-                <span className="text-yellow-500 text-xl">✔</span>
-                <span className="text-gray-700 font-medium">
-                  Transparent & Honest Recommendations
-                </span>
-              </div>
-
-              <div className="flex items-center justify-center lg:justify-start gap-2">
-                <span className="text-yellow-500 text-xl">✔</span>
-                <span className="text-gray-700 font-medium">
-                  Lifetime Claim & Policy Support
-                </span>
-              </div>
-
-            </div>
-
-            <div className="mt-6 lg:mt-8 flex flex-wrap justify-center lg:justify-start items-center gap-3 lg:gap-4">
-
-              <button className="bg-yellow-400 px-5 py-2.5 lg:px-6 lg:py-3 rounded-lg text-sm lg:text-base font-semibold hover:bg-yellow-500 transition-colors duration-300">
-                Schedule Free Consultation
-              </button>
-
-              <button className="border border-gray-300 hover:bg-gray-100 transition duration-300 px-7 py-3 rounded-lg font-semibold cursor-pointer">
-                View LIC Plans
-              </button>
-
-            </div>
-
           </div>
 
-          {/* Right Image */}
+          {/* Body */}
 
-          <div className="flex-1 flex justify-center lg:justify-evenly w-full lg:mt-8 relative">
+          <div className="p-6 md:p-10 lg:p-14">
+            <div className="flex flex-col lg:flex-row gap-10 lg:gap-14">
+              {/* LEFT SIDE */}
 
-            <div className="absolute -top-5 -left-4 bg-white shadow-lg rounded-xl px-5 py-4 hidden lg:block">
+              <div className="lg:w-1/3">
+                <div className="rounded-3xl bg-yellow-100 p-5">
+                  <img
+                    src={advisorImage}
+                    alt="Advisor"
+                    className="w-full rounded-2xl shadow-lg object-cover transition duration-300 hover:scale-[1.02]"
+                  />
+                </div>
 
-              <p className="text-3xl font-bold text-gray-900">
-                20+
-              </p>
+                <div className="mt-5 rounded-2xl bg-green-50 border border-green-200 p-4">
+                  <div className="flex items-center gap-3">
+                    <BadgeCheck className="text-green-600" size={22} />
 
-              <p className="text-sm text-gray-500">
-                Years Experience
-              </p>
+                    <div>
+                      <h4 className="font-semibold text-gray-900">
+                        Verified LIC Advisor
+                      </h4>
 
+                      <p className="text-sm text-gray-600">
+                        Trusted by hundreds of families.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+                <div className="mt-8 border-t border-gray-300 pt-8">
+                  <p className="text-s font-semibold uppercase tracking-[0.3em] text-yellow-500">
+                    My Philosophy
+                  </p>
+
+                  <p className="mt-4 text-gray-600 leading-8 italic">
+                    "Insurance is not just about policies. It's about protecting
+                    dreams, supporting families, and providing peace of mind
+                    when it's needed most. Every client deserves honest guidance
+                    and lifelong support."
+                  </p>
+                </div>
+              </div>
+
+              {/* RIGHT SIDE */}
+
+              <div className="lg:w-2/3">
+                <h2 className="text-3xl md:text-4xl font-bold text-gray-900">
+                  Akhilesh Kumar Tripathi
+                </h2>
+
+                
+
+                <p className="mt-4 text-lg font-medium text-yellow-600">
+                  CLIA Chief LIC Insurance Advisor
+                </p>
+
+                <div className="mt-8 grid gap-5 md:grid-cols-2">
+                  {/* Club */}
+
+                  <div className="flex gap-4 rounded-2xl border border-gray-200 p-5">
+                    <Award
+                      className="text-yellow-500 flex-shrink-0"
+                      size={28}
+                    />
+
+                    <div>
+                      <p className="text-sm text-gray-500">Club Membership</p>
+
+                      <h4 className="font-semibold text-gray-900">
+                        ZM Club Member
+                      </h4>
+                    </div>
+                  </div>
+
+                  {/* Agent Code */}
+
+                  <div className="flex gap-4 rounded-2xl border border-gray-200 p-5">
+                    <User className="text-yellow-500 flex-shrink-0" size={28} />
+
+                    <div>
+                      <p className="text-sm text-gray-500">LIC Agent Code</p>
+
+                      <h4 className="font-semibold text-gray-900">0179023L</h4>
+                    </div>
+                  </div>
+
+                  {/* Experience */}
+
+                  <div className="flex gap-4 rounded-2xl border border-gray-200 p-5">
+                    <Briefcase
+                      className="text-yellow-500 flex-shrink-0"
+                      size={28}
+                    />
+
+                    <div>
+                      <p className="text-sm text-gray-500">Experience</p>
+
+                      <h4 className="font-semibold text-gray-900">20+ Years</h4>
+                    </div>
+                  </div>
+
+                  {/* Serving Since */}
+
+                  <div className="flex gap-4 rounded-2xl border border-gray-200 p-5">
+                    <CalendarDays
+                      className="text-yellow-500 flex-shrink-0"
+                      size={28}
+                    />
+
+                    <div>
+                      <p className="text-sm text-gray-500">Serving Since</p>
+
+                      <h4 className="font-semibold text-gray-900">2004</h4>
+                    </div>
+                  </div>
+                </div>
+
+                {/* Divider */}
+
+                <div className="my-12 flex items-center gap-4">
+                  <div className="h-px flex-1 bg-gray-300"></div>
+                </div>
+
+                {/* Quote */}
+
+                <div className="max-w-3xl">
+                  <p className="text-sm uppercase tracking-[0.25em] text-yellow-500 font-semibold">
+                    My Commitment
+                  </p>
+
+                  <h3 className="mt-4 text-3xl md:text-4xl font-bold text-gray-900 leading-tight">
+                    Trusted Advice Today,
+                    <br />
+                    <span className="text-yellow-500">
+                      Financial Security Tomorrow.
+                    </span>
+                  </h3>
+
+                  <p className="mt-8 text-lg leading-8 text-gray-600">
+                    Choosing the right insurance is more than selecting a
+                    policy—it's about protecting your family's future. My
+                    commitment is to provide honest guidance, personalized LIC
+                    solutions, and long-term support throughout every stage of
+                    your financial journey.
+                  </p>
+                </div>
+
+                {/* Highlights */}
+
+                <div className="mt-10 grid sm:grid-cols-2 gap-5">
+                  {highlights.map((item) => (
+                    <div
+                      key={item}
+                      className="group flex items-center gap-3 rounded-xl bg-yellow-50 border border-yellow-100 p-4 transition duration-300 hover:border-yellow-300 hover:bg-yellow-100/60 hover:-translate-y-0.5 hover:shadow-sm"
+                    >
+                      <div className="flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-full bg-yellow-400 transition duration-300 group-hover:scale-110">
+                        <ShieldCheck size={18} className="text-white" />
+                      </div>
+
+                      <span className="font-medium text-gray-800">{item}</span>
+                    </div>
+                  ))}
+                </div>
+
+                {/* Buttons */}
+
+                <div className="mt-10 flex flex-wrap justify-center lg:justify-start gap-4">
+                  <button className="inline-flex items-center gap-2 rounded-lg bg-yellow-400 px-6 py-3 font-semibold text-gray-900 shadow-sm transition duration-300 hover:bg-yellow-500 hover:shadow-lg hover:shadow-yellow-400/30 hover:-translate-y-0.5 cursor-pointer">
+                    <PhoneCall size={18} />
+                    Book Consultation
+                  </button>
+
+                  <button className="group inline-flex items-center gap-2 rounded-lg border border-gray-300 px-6 py-3 font-semibold text-gray-800 transition duration-300 hover:bg-gray-100 hover:border-gray-400 hover:-translate-y-0.5 cursor-pointer">
+                    Explore Plans
+                    <ArrowRight
+                      size={18}
+                      className="transition duration-300 group-hover:translate-x-1"
+                    />
+                  </button>
+                </div>
+              </div>
             </div>
-
-            <img
-              src={advisorImage}
-              alt="LIC Advisor"
-              className="w-full max-w-[280px] sm:max-w-sm lg:max-w-md rounded-2xl lg:rounded-3xl shadow-xl lg:shadow-2xl"
-            />
-
-            <div className="absolute -bottom-6 -right-4 bg-yellow-400 rounded-xl shadow-lg px-6 py-4 hidden lg:block">
-
-              <p className="text-3xl font-bold text-gray-900">
-                500+
-              </p>
-
-              <p className="text-sm font-medium">
-                Families Guided
-              </p>
-
-            </div>
-
           </div>
-
         </div>
-
       </div>
     </section>
   );
