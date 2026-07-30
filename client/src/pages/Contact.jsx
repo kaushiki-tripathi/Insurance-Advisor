@@ -1,6 +1,9 @@
+import ContactHero from "../components/ContactHero";
 function Contact() {
   return (
-    <h1>Contact Page</h1>
+    <>
+    <ContactHero/>
+    </>
   );
 }
 

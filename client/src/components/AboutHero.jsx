@@ -42,11 +42,11 @@ function AboutHero() {
               {/* LEFT SIDE */}
 
               <div className="lg:w-1/3">
-                <div className="rounded-3xl bg-yellow-100 p-5">
+                <div className="rounded-3xl bg-yellow-100 p-3 sm:p-4 lg:p-5">
                   <img
                     src={advisorImage}
                     alt="Advisor"
-                    className="w-full rounded-2xl shadow-lg object-cover transition duration-300 hover:scale-[1.02]"
+                    className="w-full rounded-xl sm:rounded-2xl shadow-lg object-cover transition duration-300 hover:scale-[1.02]"
                   />
                 </div>
 
@@ -65,7 +65,7 @@ function AboutHero() {
                     </div>
                   </div>
                 </div>
-                <div className="mt-8 border-t border-gray-300 pt-8">
+                <div className="mt-6 lg:mt-8 border-t border-gray-300 pt-6 lg:pt-8">
                   <p className="text-s font-semibold uppercase tracking-[0.3em] text-yellow-500">
                     My Philosophy
                   </p>
@@ -77,25 +77,67 @@ function AboutHero() {
                     and lifelong support."
                   </p>
                 </div>
+                {/* Guinness World Records */}
+                <div className="mt-4 border-t border-gray-400 pt-8"></div>
+                <div className="mt-2 rounded-2xl border border-gray-300 bg-white p-4 sm:p-5 transition-all duration-300 hover:shadow-2xl ">
+                  <div className="flex items-start gap-3 sm:gap-4">
+                    {/* Icon */}
+
+                    <div className="flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-full bg-yellow-100">
+                      <Award className="text-yellow-500" size={24} />
+                    </div>
+
+                    {/* Content */}
+
+                    <div>
+                      <p className="text-xs font-semibold uppercase tracking-[0.2em] text-yellow-500">
+                        Achievement
+                      </p>
+
+                      <h4 className="mt-1 text-base sm:text-lg font-bold text-gray-900">
+                        Guinness World Records Title Attempt Participant
+                      </h4>
+
+                      <p className="mt-3 text-sm sm:text-base leading-6 sm:leading-7 text-gray-600">
+                        Proud participant in LIC India's nationwide{" "}
+                        <span className="font-medium text-gray-800">
+                          Guinness World Records title attempt
+                        </span>{" "}
+                        for the{" "}
+                        <span className="font-medium text-gray-800">
+                          Most Life Insurance Policies Sold in 24 Hours
+                        </span>
+                        , held on{" "}
+                        <span className="font-medium text-gray-800">
+                          20 January 2025.
+                        </span>
+                      </p>
+
+                      <button className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-yellow-500 transition hover:text-yellow-600 cursor-pointer">
+                        View Certificate
+                        <ArrowRight size={16} />
+                      </button>
+                    </div>
+                  </div>
+                </div>
+                
               </div>
 
               {/* RIGHT SIDE */}
 
               <div className="lg:w-2/3">
-                <h2 className="text-3xl md:text-4xl font-bold text-gray-900">
+                <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-gray-900">
                   Akhilesh Kumar Tripathi
                 </h2>
 
-                
-
                 <p className="mt-4 text-lg font-medium text-yellow-600">
-                  CLIA Chief LIC Insurance Advisor
+                  CLIA Chief LIC Advisor
                 </p>
 
                 <div className="mt-8 grid gap-5 md:grid-cols-2">
                   {/* Club */}
 
-                  <div className="flex gap-4 rounded-2xl border border-gray-200 p-5">
+                  <div className="flex gap-4 rounded-2xl border border-gray-200 p-4 sm:p-5">
                     <Award
                       className="text-yellow-500 flex-shrink-0"
                       size={28}
@@ -166,7 +208,7 @@ function AboutHero() {
                     My Commitment
                   </p>
 
-                  <h3 className="mt-4 text-3xl md:text-4xl font-bold text-gray-900 leading-tight">
+                  <h3 className="mt-4 text-2xl sm:text-3xl lg:text-4xl font-bold text-gray-900 leading-tight">
                     Trusted Advice Today,
                     <br />
                     <span className="text-yellow-500">
@@ -174,7 +216,7 @@ function AboutHero() {
                     </span>
                   </h3>
 
-                  <p className="mt-8 text-lg leading-8 text-gray-600">
+                  <p className="mt-8 text-base sm:text-lg leading-8 text-gray-600">
                     Choosing the right insurance is more than selecting a
                     policy—it's about protecting your family's future. My
                     commitment is to provide honest guidance, personalized LIC
@@ -203,12 +245,12 @@ function AboutHero() {
                 {/* Buttons */}
 
                 <div className="mt-10 flex flex-wrap justify-center lg:justify-start gap-4">
-                  <button className="inline-flex items-center gap-2 rounded-lg bg-yellow-400 px-6 py-3 font-semibold text-gray-900 shadow-sm transition duration-300 hover:bg-yellow-500 hover:shadow-lg hover:shadow-yellow-400/30 hover:-translate-y-0.5 cursor-pointer">
+                  <button className="w-full sm:w-auto inline-flex items-center gap-2 rounded-lg bg-yellow-400 px-6 py-3 font-semibold text-gray-900 shadow-sm transition duration-300 hover:bg-yellow-500 hover:shadow-lg hover:shadow-yellow-400/30 hover:-translate-y-0.5 cursor-pointer">
                     <PhoneCall size={18} />
                     Book Consultation
-                  </button>
+                  </button>  
 
-                  <button className="group inline-flex items-center gap-2 rounded-lg border border-gray-300 px-6 py-3 font-semibold text-gray-800 transition duration-300 hover:bg-gray-100 hover:border-gray-400 hover:-translate-y-0.5 cursor-pointer">
+                  <button className="w-full sm:w-auto inline-flex items-center gap-2 rounded-lg group inline-flex items-center gap-2 rounded-lg border border-gray-300 px-6 py-3 font-semibold text-gray-800 transition duration-300 hover:bg-gray-100 hover:border-gray-400 hover:-translate-y-0.5 cursor-pointer">
                     Explore Plans
                     <ArrowRight
                       size={18}
