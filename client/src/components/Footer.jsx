@@ -43,7 +43,7 @@ function Footer() {
 
             <div className="flex gap-3 sm:gap-4 mt-4 sm:mt-8">
               <a
-                href="https://linkedin.com"
+                href="https://www.linkedin.com/in/akhilesh-tripathi-6b1ab1159"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="p-2.5 sm:p-3 rounded-full bg-slate-800 hover:bg-yellow-400 hover:text-black transition duration-300"
